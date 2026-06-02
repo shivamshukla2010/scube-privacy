@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy — SCube Gmail SyncForce</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --blue: #0077b5;
+      --cyan: #00a0dc;
+      --text: #1a1a1a;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --surface: #f8fafc;
+      --bg: #ffffff;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    /* Header */
+    .header {
+      background: linear-gradient(135deg, #005f92 0%, #0077b5 35%, #00a0dc 70%, #0091c7 100%);
+      background-size: 200% 200%;
+      animation: shift 8s ease-in-out infinite;
+      padding: 48px 24px;
+      text-align: center;
+      color: white;
+    }
+    @keyframes shift {
+      0%, 100% { background-position: 0% 50%; }
+      50%       { background-position: 100% 50%; }
+    }
+    .header-logo {
+      width: 72px; height: 72px; border-radius: 16px;
+      margin: 0 auto 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    }
+    .header h1 { font-size: 28px; font-weight: 800; margin-bottom: 6px; }
+    .header .sub { font-size: 15px; opacity: 0.85; }
+    .header .badge {
+      display: inline-block; margin-top: 14px;
+      background: rgba(255,255,255,0.18); border: 1px solid rgba(255,255,255,0.3);
+      padding: 4px 14px; border-radius: 20px; font-size: 12px; font-weight: 600;
+    }
+
+    /* Layout */
+    .container { max-width: 780px; margin: 0 auto; padding: 48px 24px 80px; }
+
+    .meta {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 10px; padding: 16px 20px; margin-bottom: 40px;
+      display: flex; gap: 32px; flex-wrap: wrap;
+      font-size: 13px; color: var(--muted);
+    }
+    .meta strong { color: var(--text); display: block; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 2px; }
+
+    /* Sections */
+    .section { margin-bottom: 40px; }
+    h2 {
+      font-size: 18px; font-weight: 700; color: var(--blue);
+      border-left: 4px solid var(--cyan); padding-left: 12px;
+      margin-bottom: 14px;
+    }
+    p { margin-bottom: 12px; font-size: 15px; color: #374151; }
+    ul { margin: 8px 0 12px 20px; }
+    ul li { font-size: 15px; color: #374151; margin-bottom: 6px; }
+
+    /* Highlight box */
+    .highlight {
+      background: #eff6ff; border: 1px solid #bfdbfe;
+      border-radius: 10px; padding: 16px 20px; margin: 16px 0;
+    }
+    .highlight p { margin: 0; color: #1e40af; font-weight: 500; }
+
+    .warn {
+      background: #f0fdf4; border: 1px solid #bbf7d0;
+      border-radius: 10px; padding: 16px 20px; margin: 16px 0;
+    }
+    .warn p { margin: 0; color: #166534; font-weight: 500; }
+
+    /* Permission table */
+    table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 14px; }
+    th { background: var(--blue); color: white; padding: 10px 14px; text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; }
+    th:first-child { border-radius: 8px 0 0 0; }
+    th:last-child { border-radius: 0 8px 0 0; }
+    td { padding: 10px 14px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tr:nth-child(even) td { background: var(--surface); }
+    td:first-child { font-weight: 600; color: var(--blue); white-space: nowrap; }
+
+    /* Footer */
+    .footer {
+      border-top: 1px solid var(--border); margin-top: 60px;
+      padding-top: 24px; text-align: center;
+      font-size: 13px; color: var(--muted);
+    }
+    .footer a { color: var(--blue); text-decoration: none; }
+    .footer a:hover { text-decoration: underline; }
+
+    @media (max-width: 600px) {
+      .meta { flex-direction: column; gap: 12px; }
+      .header h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="header">
+  <img src="https://raw.githubusercontent.com/shivamshukla2010/GmailSyncForce/main/chrome-extension/icons/icon128.png" alt="SCube Gmail SyncForce" class="header-logo"/>
+  <h1>⚡ Gmail SyncForce</h1>
+  <div class="sub">by SCube — Privacy Policy</div>
+  <div class="badge">Chrome Extension · Manifest V3</div>
+</div>
+
+<div class="container">
+
+  <div class="meta">
+    <div><strong>Effective Date</strong>June 2, 2026</div>
+    <div><strong>Last Updated</strong>June 2, 2026</div>
+    <div><strong>Version</strong>1.5.0</div>
+    <div><strong>Developer</strong>SCube</div>
+  </div>
+
+  <!-- 1 -->
+  <div class="section">
+    <h2>1. Overview</h2>
+    <p>SCube Gmail SyncForce ("the Extension") is a Chrome browser extension that bridges Gmail and Salesforce. This Privacy Policy explains what data the Extension accesses, how it is used, and — crucially — what it never does with your data.</p>
+    <div class="warn">
+      <p>✅ The short version: your data never leaves your own browser except to go directly to your own Salesforce org or your chosen AI provider using your own API key. We collect nothing. We store nothing on our servers. We have no servers.</p>
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="section">
+    <h2>2. Data the Extension Accesses</h2>
+    <p>The Extension reads the following data solely to perform its core function — logging Gmail emails to Salesforce:</p>
+    <ul>
+      <li><strong>Email content</strong> — sender address, recipient addresses, subject line, body text, and attachments of the currently open Gmail thread</li>
+      <li><strong>Gmail thread metadata</strong> — thread ID used to detect duplicate logging</li>
+      <li><strong>Salesforce OAuth token</strong> — obtained via the OAuth 2.0 flow; stored only in <code>chrome.storage.local</code> on your device</li>
+      <li><strong>User settings</strong> — preferences such as AI provider choice, muting rules, theme, and field mappings; stored only in <code>chrome.storage.local</code> on your device</li>
+      <li><strong>AI API keys</strong> — Anthropic, OpenAI, or Google API keys you optionally enter; stored only in <code>chrome.storage.local</code> on your device</li>
+    </ul>
+  </div>
+
+  <!-- 3 -->
+  <div class="section">
+    <h2>3. How Data Is Used</h2>
+    <ul>
+      <li><strong>Salesforce logging</strong> — email subject, body, and participant details are sent directly from your browser to your own Salesforce org via the Salesforce REST API to create Tasks and upload files</li>
+      <li><strong>Contact/Lead matching</strong> — sender email addresses are sent to your Salesforce org in SOQL queries to find matching records</li>
+      <li><strong>AI summarisation</strong> — when you explicitly click "Summarise Thread", the email body is sent directly to your chosen AI provider (Anthropic, OpenAI, or Google) using your own API key</li>
+      <li><strong>Local activity log</strong> — a log of logged emails is stored locally in <code>chrome.storage.local</code> and displayed in the extension popup; it never leaves your device</li>
+    </ul>
+    <div class="highlight">
+      <p>📌 All network requests go directly from your browser to either your Salesforce org or your AI provider. There is no intermediate server, proxy, or third-party service operated by SCube.</p>
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="section">
+    <h2>4. Data We Do NOT Collect</h2>
+    <ul>
+      <li>We do <strong>not</strong> collect, transmit, or store any of your email content on any server we operate</li>
+      <li>We do <strong>not</strong> collect analytics, usage metrics, crash reports, or telemetry of any kind</li>
+      <li>We do <strong>not</strong> collect your Salesforce credentials, OAuth tokens, or AI API keys — they remain on your device only</li>
+      <li>We do <strong>not</strong> share any data with any third party except your own Salesforce org and your chosen AI provider (using your own key)</li>
+      <li>We do <strong>not</strong> use cookies or tracking pixels</li>
+      <li>We do <strong>not</strong> have user accounts, registration, or any server-side infrastructure</li>
+    </ul>
+  </div>
+
+  <!-- 5 -->
+  <div class="section">
+    <h2>5. Permissions Explained</h2>
+    <table>
+      <thead>
+        <tr><th>Permission</th><th>Why It Is Required</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>activeTab</td>
+          <td>Reads the currently open Gmail thread (sender, recipients, subject, body, attachments) to populate the logging panel.</td>
+        </tr>
+        <tr>
+          <td>storage</td>
+          <td>Saves OAuth tokens, settings, AI API keys, and activity log locally on your device in <code>chrome.storage.local</code>. Nothing is sent externally.</td>
+        </tr>
+        <tr>
+          <td>identity</td>
+          <td>Launches the Salesforce OAuth 2.0 authorisation flow via <code>chrome.identity.launchWebAuthFlow</code> to obtain an access token for your org.</td>
+        </tr>
+        <tr>
+          <td>tabs</td>
+          <td>Detects Gmail tab navigation to inject the hub button, and broadcasts theme changes across multiple open Gmail tabs.</td>
+        </tr>
+        <tr>
+          <td>alarms</td>
+          <td>Powers the Send Later feature — schedules a wake-up to reopen a drafted email at a user-specified future time.</td>
+        </tr>
+        <tr>
+          <td>notifications</td>
+          <td>Displays a local desktop notification when a Send Later email is about to be sent so you can cancel if needed.</td>
+        </tr>
+        <tr>
+          <td>mail.google.com</td>
+          <td>Runs the content script that injects the Salesforce Hub panel and sidebar into Gmail.</td>
+        </tr>
+        <tr>
+          <td>*.salesforce.com / *.force.com</td>
+          <td>Makes REST API calls directly to your Salesforce org for SOQL queries, Task creation, file uploads, and Chatter posts.</td>
+        </tr>
+        <tr>
+          <td>api.anthropic.com / api.openai.com / generativelanguage.googleapis.com</td>
+          <td>Sends email thread text to your chosen AI provider using your own BYOK API key, only when you explicitly click the Summarise button.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 6 -->
+  <div class="section">
+    <h2>6. Data Storage &amp; Retention</h2>
+    <p>All data stored by the Extension lives exclusively in <code>chrome.storage.local</code> on your device:</p>
+    <ul>
+      <li><strong>OAuth token</strong> — retained until you click "Disconnect" in the popup or uninstall the Extension</li>
+      <li><strong>Settings and API keys</strong> — retained until you clear them or uninstall the Extension</li>
+      <li><strong>Activity log</strong> — retained locally; you can clear it from the Activity tab at any time</li>
+    </ul>
+    <p>Uninstalling the Extension removes all locally stored data automatically via Chrome's standard extension lifecycle.</p>
+  </div>
+
+  <!-- 7 -->
+  <div class="section">
+    <h2>7. Third-Party Services</h2>
+    <p>The Extension communicates with the following third-party services solely on your instruction and using your own credentials:</p>
+    <ul>
+      <li><strong>Salesforce</strong> — your own org at the instance URL you configure. Governed by your Salesforce agreement and <a href="https://www.salesforce.com/company/privacy/" target="_blank">Salesforce's Privacy Policy</a>.</li>
+      <li><strong>Anthropic Claude API</strong> (optional, BYOK) — governed by <a href="https://www.anthropic.com/privacy" target="_blank">Anthropic's Privacy Policy</a>.</li>
+      <li><strong>OpenAI API</strong> (optional, BYOK) — governed by <a href="https://openai.com/policies/privacy-policy" target="_blank">OpenAI's Privacy Policy</a>.</li>
+      <li><strong>Google Gemini API</strong> (optional, BYOK) — governed by <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy Policy</a>.</li>
+    </ul>
+    <p>The Extension does not use any analytics, advertising, or tracking SDKs.</p>
+  </div>
+
+  <!-- 8 -->
+  <div class="section">
+    <h2>8. Security</h2>
+    <ul>
+      <li>All communication with Salesforce and AI providers uses HTTPS/TLS</li>
+      <li>OAuth tokens and API keys are stored only in <code>chrome.storage.local</code>, which is sandboxed to the Extension and not accessible by websites or other extensions</li>
+      <li>The Extension uses Chrome Manifest V3, which enforces strict Content Security Policy and prohibits remote code execution</li>
+      <li>No Consumer Key or Consumer Secret is hardcoded in the Extension — you enter your own credentials</li>
+    </ul>
+  </div>
+
+  <!-- 9 -->
+  <div class="section">
+    <h2>9. Children's Privacy</h2>
+    <p>The Extension is not directed at children under the age of 13 and does not knowingly collect any information from children. It is a professional productivity tool intended for Salesforce users in a business context.</p>
+  </div>
+
+  <!-- 10 -->
+  <div class="section">
+    <h2>10. Changes to This Policy</h2>
+    <p>If this Privacy Policy is updated, the revised version will be published at this URL with an updated "Last Updated" date. Continued use of the Extension after any changes constitutes acceptance of the updated policy.</p>
+    <p>Given that the Extension collects no user data, material changes to this policy are unlikely. Any change that introduces data collection will be communicated prominently in the Chrome Web Store listing and in the Extension popup.</p>
+  </div>
+
+  <!-- 11 -->
+  <div class="section">
+    <h2>11. Contact</h2>
+    <p>If you have any questions about this Privacy Policy or the Extension's data practices, please open an issue on the GitHub repository:</p>
+    <div class="highlight">
+      <p>🐛 <a href="https://github.com/shivamshukla2010/GmailSyncForce/issues" target="_blank" style="color:#1d4ed8">github.com/shivamshukla2010/GmailSyncForce/issues</a></p>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>⚡ <strong>SCube Gmail SyncForce</strong> — Gmail × Salesforce × AI</p>
+    <p style="margin-top:6px">
+      <a href="https://github.com/shivamshukla2010/GmailSyncForce">GitHub Repository</a> ·
+      <a href="https://github.com/shivamshukla2010/GmailSyncForce/issues">Report an Issue</a>
+    </p>
+    <p style="margin-top:12px; font-size:12px;">© 2026 SCube. This extension is open source and free to use.</p>
+  </div>
+
+</div>
+</body>
+</html>
